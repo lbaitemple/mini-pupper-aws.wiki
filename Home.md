@@ -1,8 +1,7 @@
 Welcome to the mini-pupper-aws wiki!
 
 
-## camera
+## [camera](https://github.com/luxonis/depthai-ros)
 ```
-sudo pip3 install pydantic
-sudo apt-get install ros-humble-usb-cam -y
+sudo wget -qO- https://raw.githubusercontent.com/luxonis/depthai-ros/main/install_dependencies.sh | sudo bash
 ```
