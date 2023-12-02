@@ -10,3 +10,7 @@ sudo wget -qO- https://raw.githubusercontent.com/luxonis/depthai-ros/main/instal
 git clone https://github.com/RobotWebTools/web_video_server.git src/web_video_server  -b ros2
 sudo apt install python3-roslib -y
 ```
+
+```
+ros2 launch depthai_examples mobile_publisher.launch.py camera_model:=OAK-D-LITE
+```
