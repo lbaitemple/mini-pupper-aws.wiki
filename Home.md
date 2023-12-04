@@ -14,3 +14,8 @@ sudo apt install python3-roslib -y
 ```
 ros2 launch depthai_examples mobile_publisher.launch.py camera_model:=OAK-D-LITE
 ```
+
+
+```
+sudo apt install python3-roslib  -y
+```
