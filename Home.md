@@ -18,6 +18,6 @@ ros2 launch depthai_examples mobile_publisher.launch.py camera_model:=OAK-D-LITE
 
 
 ```
-git clone -b ros2 https://github.com/ros-drivers/usb_cam
+git clone -b ros2 https://github.com/ros-drivers/usb_cam/
 sudo apt install python3-roslib  -y
 ```
